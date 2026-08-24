@@ -48,6 +48,8 @@ from chat import chat_with_agent, redis_memory
 from tools.product_search_tool import ProductSearchTool
 import json
 
+import utils.transport
+import utils.session
 # Initialize the product search tool
 search_tool = ProductSearchTool()
 
